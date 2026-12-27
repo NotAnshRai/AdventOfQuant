@@ -38,6 +38,10 @@ The gap between 22.5% forecast demand and the 25% cutoff was 2.5 percentage poin
 
 All five single-asset choices come first, which is the check I skipped. It also shows how the case for Toy weakens as the forecast error grows.
 
+## Follow-up
+
+After Day 6 I designed [Crowdsim](https://github.com/NotAnshRai/Crowdsim), a Monte Carlo simulator in C for games where the payoff depends on the crowd. It replays Day 6 exactly and can search every possible split.
+
 ## Evidence
 
 [shares](Day_06_shares.csv) · [Result ledger](../../data/rounds.csv) · [Source notes](../../data/README.md#season-files)

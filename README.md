@@ -27,6 +27,8 @@ I shared first place in the snowball duel at step 63. In the auction, I beat eve
 | [data](data/README.md) | Results ledger, research inputs and source notes |
 | [tests](tests) | 46 checks on the daily scripts, the paper and the forecasts |
 
+**Related project:** [Crowdsim](https://github.com/NotAnshRai/Crowdsim), a Monte Carlo simulator in C that I designed after Day 6.
+
 ## The 25 games
 
 ![Daily scores and five bonus replacements](figures/season.png)
