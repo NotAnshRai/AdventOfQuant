@@ -1,0 +1,39 @@
+{
+  "game": "bluff, every pair plays",
+  "entries": 304,
+  "games": 921120,
+  "best": 3.629538,
+  "median": 2.320462,
+  "styles": {
+    "ignores its tag": [
+      14,
+      -4.1594,
+      1.0931
+    ],
+    "stops below tag": [
+      4,
+      -19.092,
+      -9.9658
+    ],
+    "stops at tag": [
+      38,
+      -9.265,
+      -4.6206
+    ],
+    "between": [
+      16,
+      -4.1534,
+      0.2518
+    ],
+    "near fair value": [
+      98,
+      2.4193,
+      3.6256
+    ],
+    "past fair value": [
+      134,
+      2.3584,
+      3.6295
+    ]
+  }
+}

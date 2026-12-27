@@ -1,0 +1,39 @@
+{
+  "game": "truce, every pair plays",
+  "entries": 330,
+  "rounds": 50,
+  "best": 2.816109,
+  "median": 2.630456,
+  "styles": {
+    "always throw": [
+      14,
+      1.5192,
+      1.7345
+    ],
+    "throws first": [
+      62,
+      2.4475,
+      2.8092
+    ],
+    "grudger": [
+      10,
+      2.4686,
+      2.8001
+    ],
+    "tit for tat": [
+      74,
+      2.7324,
+      2.8161
+    ],
+    "lets one go": [
+      166,
+      2.6142,
+      2.7688
+    ],
+    "always keep": [
+      4,
+      2.4063,
+      2.4691
+    ]
+  }
+}

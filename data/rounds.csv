@@ -1,0 +1,31 @@
+round,title,summary_entries,reported_place,display_points_before_replacement,bonus_used,calendar_contribution,recorded_choice_or_status,evidence_note
+1,Nine elevenths,634,70,97.5,,97.5,19.815,Season ledger. Early scoring can differ from later rank points.
+2,Santa's Gift Delivery,582,4,79.3,,79.3,5 0 0 21 1 1 72,Reported in season summary. No independent receipt check.
+3,Stocking Stakes,540,96,83.2,,83.2,Open with 4/1/check/1/4 through tags 5/12/70/90/100. Response cutoffs 42 and 71,Reported match subtotals do not cover every entry.
+4,Snowball duel,522,1,99.8,,99.8,Step 63,Original result page 51.71. Final calendar 99.8.
+5,Santa's Order Book,443,44,96.8,,96.8,Quote offsets 17.5 / 2 / 1.5 and size 10 each way,Reported in season summary. No independent receipt check.
+6,The North Pole Commodity Exchange,469,190,59.4,,59.4,53 0 42 0 5 in the archived asset order,Earlier capture had 470 entries.
+7,Santa's Wobbly Coins,502,42,91.8,,91.8,Interval 0.15 to 0.45 after eight flips,Earlier capture had 503 entries.
+8,The North Pole Gift Rush,460,213,53.5,,53.5,A + D and Sack estimate 95,Earlier capture had 461 entries.
+9,The Reindeer Derby,430,107,81.3,,81.3,35 / 25 / 19 / 10 / 11 with early multiplier,Earlier report 432 entrants and 75.4. Later calendar 81.3.
+10,The Gingerbread Bank Run,420,169,59.1,,59.1,Withdrawal day 6. Season archive gives panic 100 and guess 7,Screen confirms withdrawal day 6 and a 20-point guess bonus in the 423-entry snapshot. Exact panic setting and guess taken from the summary.
+11,The Cookie Jar,408,269,28.6,B1,100,Guess 39,Latest result screen 269 of 408 before bonus. Older record 271 of 410.
+12,The North Pole Exchange,389,44,88.1,,88.1,70 CTBC and 30 CTBSC,Earlier snapshot 392 entries.
+13,The Snowball Cup,389,310,35.3,B3,94.7,"Back Sleigh 6, Wrapping 3, Candy 1. Against Icicle 10",Reported in season summary. No independent receipt check.
+14,The Snow Fort Siege,382,8,96.3,,96.3,2 4 4 4 3 3 26 30 33 2 with 11 hires,Some source summaries reflect a different population.
+15,The Snowman Contest,376,298,35.4,B4,40,Target 17,Reported in season summary. No independent receipt check.
+16,The Ice Quarry,350,330,31.4,B2,96.3,"Gems 3 to 9 and 17 to 19, no tickets",Reported in season summary. No independent receipt check.
+17,The Reindeer Fly-Off,346,173,48,,48,42 / 3 / 12 / 42,Reported in season summary. No independent receipt check.
+18,The Candy Cane Lane Christmas Market,317,236,37,B5,100,Cookie stall at 94,Reported in season summary. No independent receipt check.
+19,The Late Arrivals,324,22,87.4,,87.4,Arrival 20,Reported in season summary. No independent receipt check.
+20,The Frozen Chessboard,328,1,100,,100,"G6, first minute, held",Crowd 68 with 18 others and 14 visible. Bonus about 1.5x.
+21,Twenty-One Pips,319,21,86.2,,86.2,1 1 1 5 6 7,Submitted order 765111 is equivalent. Published counts are partial.
+22,The Reindeer Auction,295,177,42.6,,42.6,Bid 83,"Result screen confirms the entry and 267 wins, 3 ties, 24 losses."
+23,The Snowball Fight,310,132,51.2,,51.2,MDTDMDTM,"116 wins, 96 draws, 97 losses. Displayed total increased 51.3."
+24,Santa's Gift Wall,297,36,79.7,,79.7,"Gift 4 bid 6, 7 bid 17, 8 bid 20, 9 bid 21, 15 bid 36","Result screen confirms five bids. Won 4, paid 94, ended at 201."
+25,The Present Raid,278,46,73.8,,73.8,I1 start. Entire sequence not confirmed,Result confirms 62.46. Candidate path beyond I1 remains tentative.
+B1,Bonus 1: The maximum game,397,1,100,,,Stepped bids reported from 68 to 92,Reported in season summary. No independent receipt check.
+B2,Bonus 2: The Snowball Truce,330,7,96.3,,,Second version per season notes,Reported in season summary. No independent receipt check.
+B3,Bonus 3: The Gift Tag Bluff,304,9,94.7,,,Archived Bonus3.py from a separate AI chat,Reported in season summary. No independent receipt check.
+B4,Bonus 4: The Lowest Unique Gift,263,176,40,,,Submitted version unresolved,"Result screen 0.0602, 176 of 263. Exact source uncertain."
+B5,Bonus 5: Santa's Wrapped Boxes,245,1,100,,,"Claude-assisted policy, v5 matches the recorded checks",243 ranked and 245 entries. No authenticated server copy of the code.

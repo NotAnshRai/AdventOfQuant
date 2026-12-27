@@ -1,0 +1,31 @@
+round,title,entries,figures
+1,Nine elevenths,634,"mean 21.715, median 20.465"
+2,Santa's Gift Delivery,582,best 81.5
+3,Stocking Stakes,540,best 90.9
+4,Snowball duel,522,median step 49
+5,Santa's Order Book,443,"best 5.66, median 5.01"
+6,The North Pole Commodity Exchange,469,"best 200, median 105"
+7,Santa's Wobbly Coins,502,"best +82.97, median +36.27"
+8,The North Pole Gift Rush,460,
+9,The Reindeer Derby,430,
+10,The Gingerbread Bank Run,420,
+11,The Cookie Jar,408,"mean 37.63, median 38"
+12,The North Pole Exchange,389,
+13,The Snowball Cup,389,"best 70, median 34"
+14,The Snow Fort Siege,382,"best 10082.75, median 7463.75"
+15,The Snowman Contest,376,"best 30.6708, median 30.3822, median target 42"
+16,The Ice Quarry,350,"best 0.6065, median 0.5498, 230 thieves with 1663 tickets"
+17,The Reindeer Fly-Off,346,"best 1.8868, median 1.5101"
+18,The Candy Cane Lane Christmas Market,317,"best 142.5, median 25"
+19,The Late Arrivals,324,"best 42.31, median 34.09, median arrival 12"
+20,The Frozen Chessboard,328,"best 2.2027, median 1.9031"
+21,Twenty-One Pips,319,"best 76.42, median 52.83, 69 different dice"
+22,The Reindeer Auction,295,"best 21.24, average bid 39.56, median bid 31"
+23,The Snowball Fight,310,"best 72.01, median 46.28, 83 different plans"
+24,Santa's Gift Wall,297,"best 240, median 150"
+25,The Present Raid,278,"best 65.15, median 57.91"
+B1,The maximum game,397,"best 0.5048, median 0.2627"
+B2,The Snowball Truce,330,"best 2.8161, median 2.6305"
+B3,The Gift Tag Bluff,304,"best 3.6295, median 2.3205"
+B4,The Lowest Unique Gift,263,
+B5,Santa's Wrapped Boxes,245,best 3121.38

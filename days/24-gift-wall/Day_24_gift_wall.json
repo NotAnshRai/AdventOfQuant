@@ -1,0 +1,43 @@
+{
+ "source": "Published result page on advent.istc.co, read 25 December 2026. Totals only.",
+ "players": 297,
+ "best final coins": 240,
+ "median final coins": 150,
+ "players who won nothing": 75,
+ "average gifts won": 2.02,
+ "players by final coins": {
+  "exactly 100": 77,
+  "101-125": 28,
+  "126-150": 52,
+  "151-175": 57,
+  "above 175": 83
+ },
+ "average final coins by number of gifts bid on (and players)": {
+  "1": [
+   111.14,
+   7
+  ],
+  "2-3": [
+   165.45,
+   84
+  ],
+  "4-6": [
+   160.45,
+   108
+  ],
+  "7 or more": [
+   128.52,
+   98
+  ]
+ },
+ "best possible answer": {
+  "final coins": 316,
+  "bids by gift": {
+   "2": 4,
+   "10": 16,
+   "12": 22,
+   "19": 31,
+   "20": 26
+  }
+ }
+}

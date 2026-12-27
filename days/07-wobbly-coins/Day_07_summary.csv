@@ -1,0 +1,15 @@
+group,bin,count,avg_profit
+width,under .1,23,-386454320
+width,.1-.2,81,-236415736
+width,.2-.35,190,-2021.1
+width,.35-.5,151,36.35
+width,.5-.7,12,33.25
+width,.7 or more,5,-313.68
+flips,None,18,-7.03
+flips,1-2,13,8.08
+flips,3-4,30,31.13
+flips,5-6,136,36.74
+flips,7-8,104,19.35
+flips,9-11,76,19.74
+flips,12-15,55,-17.54
+flips,16+,71,-526988646
