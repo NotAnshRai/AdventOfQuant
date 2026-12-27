@@ -4,7 +4,7 @@
 
 Days 1, 2, 21 and 22 use my account of the choice. Elsewhere I reconstruct how the strategy could work from entries, archived alternatives and results. Hypothetical examples illustrate the trade-offs. They are not additional observations.
 
-Daily scores are shown before replacements. Select any heading for that round’s evidence and supporting files.
+Daily scores are shown before replacements. Points follow place only from Day 13. Days 1 to 12 keep the points they were first scored with. Select any heading for that round’s evidence and supporting files.
 
 ## [Day 01 · Nine elevenths](../days/01-nine-elevenths/README.md)
 
@@ -125,7 +125,7 @@ That trade gave me a way to assess the choice afterwards. One rival at 65 offset
 
 ### What happened
 
-Against step 65 my expected payoff was +0.3895 at 63 and −0.4155 at 67. Differences at 64–66 accounted for 77.3% of the change in the margin between those choices. I shared first. In the replay, 67 placed 333rd.
+Against step 65 my expected payoff was +0.3895 at 63 and −0.4155 at 67. Differences at 64–66 accounted for 77.3% of the change in the margin between those choices. I shared first. In the replay, 67 placed 333rd. The result page showed 51.71. The later calendar shows 99.8, the share of rivals beaten with ties at half.
 
 > Against 65, the swing from 67 to 63 is 0.3895 + 0.4155 = 0.805
 

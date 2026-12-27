@@ -36,7 +36,7 @@ The gap between 22.5% forecast demand and the 25% cutoff was 2.5 percentage poin
 
 [day06.py](day06.py) · `python days/06-commodity-exchange/day06.py`
 
-All five single-asset choices come first, which is the check I skipped. It also shows how the case for Toy weakens as the forecast error grows.
+All five single-asset choices come first, which is the check I skipped. It also shows how the case for Toy weakens as the forecast error grows. Candy here is Candy Bonds, listed as Bonds in the data file.
 
 ## Follow-up
 

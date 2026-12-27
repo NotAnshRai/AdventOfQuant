@@ -32,7 +32,7 @@ Only 40 and 27 people chose the two targets. I overestimated their combined coun
 
 [day21.py](day21.py) · `python days/21-twenty-one-pips/day21.py`
 
-This lists all 331 dice. 94 of them beat both favourites. Against the published entries mine ranks 8th, and 0 1 3 3 7 7 is the best.
+This lists all 331 dice. 94 of them beat both favourites. Against the published entries mine ties for 7th, and 0 1 3 3 7 7 is the best.
 
 ## Evidence
 

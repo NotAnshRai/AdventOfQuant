@@ -36,7 +36,7 @@ The sweep puts 46 just above 29, while one summary calls 29 best. They differ by
 
 [day15.py](day15.py) · `python days/15-snowman-contest/day15.py`
 
-This works out every target exactly and lands within 0.2 points of the published curve on average. Any target from the high twenties to 60 does about as well as 29.
+This works out every height exactly, estimates the rivals from the published bands and lands within 0.2 points of the published curve on average. On the published curve, 24 targets between 26 and 60 are within 0.25 points of the best.
 
 ## Evidence
 

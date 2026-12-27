@@ -10,10 +10,10 @@ I shared first place in the snowball duel at step 63. In the auction, I beat eve
 
 | Question | Result | Evidence |
 |---|---|---|
-| Can the same opponent frequencies change my optimal bid? | With two rivals, changing how they pair up moves the points optimum from 100 to 31–49. Bid 31 maximises expected net in both. | [Exact example](paper/results/auction_pairs.csv) |
+| Can the same opponent frequencies change my optimal bid? | With two rivals, changing who meets whom moves the best bid for points from 21–24 to 46–49. Every bid keeps the same expected net. | [Exact example](paper/results/auction_pairs.csv) |
 | Does the distinction matter at competition scale? | Rearranging the same bids across 53,760 simulated rooms preserves every mean net. Bid 83 moves from 65.17 to 77.20 mean points. Bid 82 still wins both. | [Synthetic comparison](paper/results/auction_synthetic.csv) |
 | Did a winning entry validate my forecast? | Step 63 shared first in the duel. One reconstructed model preferred 67, which would have finished 333rd. Another picked 63 but overstated its payoff by more than double. | [Historical replay](paper/results/duel_replay.csv) |
-| Were my crowd forecasts any good? | My 80% ranges caught the real share 55 times out of 95. They beat an even guess in nine of ten games. | [Scorecard](forecasts/README.md) |
+| Were my crowd forecasts any good? | My 80% ranges caught the real share 55 times out of 95. My mean forecasts overlapped the real room more than an even guess did in nine of ten games. | [Scorecard](forecasts/README.md) |
 
 ## Where things are
 
@@ -25,7 +25,7 @@ I shared first place in the snowball duel at step 63. In the auction, I beat eve
 | [forecasts](forecasts/README.md) | My simulated crowds scored against the real ones |
 | [season](season/README.md) | All 30 decisions in one read, as text and as a PDF |
 | [data](data/README.md) | Results ledger, research inputs and source notes |
-| [tests](tests) | 46 checks on the daily scripts, the paper and the forecasts |
+| [tests](tests) | 52 checks on the daily scripts, the paper and the forecasts |
 
 **Related project:** [Crowdsim](https://github.com/NotAnshRai/Crowdsim), a Monte Carlo simulator in C that I designed after Day 6.
 
@@ -79,7 +79,7 @@ The B1, B3, B4 and B5 pages link to archived Python policies with version notes.
 | 20–22 | [Bonus 4 · Lowest Unique Gift](bonus/B4-lowest-unique-gift/README.md) | Adaptive competition | Histogram policy trials | 176 / 263 | 40.0 | Day 18 · +3 |
 | 23–25 | [Bonus 5 · Wrapped Boxes](bonus/B5-wrapped-boxes/README.md) | Budget allocation | Preview policy, v5 likely | 1 / 245 | 100.0 | Day 16 · +68.6 |
 
-The tables use original daily scores before replacements. The calendar credits Day 4 with 99.8 after the scoring update. Some early snapshots have different entry counts. The [ledger](data/rounds.csv) notes where two snapshots differ. The five bonuses added 263.3 to the rounded daily figures. These sum to 1,986.0 after replacements. The official leaderboard shows 1,986.3. Rounding may explain the difference.
+The tables use original daily scores before replacements. Points follow place only from Day 13. The [contest rules](https://advent.istc.co/rules) let Days 1 to 12 keep the points they were first scored with, so those days don’t share one curve. Day 4 first showed 51.71. The later calendar gives 99.8, which is the share of rivals I beat with ties counted as half. Some early snapshots have different entry counts. The [ledger](data/rounds.csv) notes where two snapshots differ. The five bonuses added 263.3 to the rounded daily figures. These sum to 1,986.0 after replacements. The official leaderboard shows 1,986.3. Rounding may explain the difference.
 
 ## What the average opponent misses
 
@@ -93,7 +93,7 @@ This project asks **when can I replace a whole field with an average opponent?**
 
 ## How good were my crowd forecasts?
 
-On ten nights I simulated the whole room before the round closed. I scored those forecasts against the real rooms.
+On ten nights I saved a model of the whole room before the round closed. On 27 December I drew 500 rooms from each model and scored them against the real rooms.
 
 - **Too sure.** My 80% ranges caught the real share 55 times out of 95, or 58%.
 - **Better than guessing.** Across ten games, my forecasts achieved 80.6% average distributional overlap with observed crowds, compared with 65.8% for a uniform baseline.
@@ -125,11 +125,11 @@ Any single day runs on its own in seconds. The [days page](days/README.md) lists
 python days/18-christmas-market/day18.py
 ```
 
-The auction example from the paper needs no third-party packages. At 40 the expected net is 10 in both experiments. The expected points are 65 and 100. At 100 the net is negative in both experiments. Check why that bid still wins the first experiment on points.
+The auction example from the paper needs no third-party packages. Bids 21 and 46 both expect a net of 4 in both experiments. For points, 21 is best in the first and 46 is best in the second.
 
 ```bash
-python paper/day22.py 40
-python paper/day22.py 100
+python paper/day22.py 21
+python paper/day22.py 46
 ```
 
 This scores the forecasts, rebuilds the paper’s tables and runs every test.

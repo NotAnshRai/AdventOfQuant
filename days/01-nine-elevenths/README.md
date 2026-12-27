@@ -32,7 +32,7 @@ I came closer by going lower, but 19 itself would have been closer still. Workin
 
 [day01.py](day01.py) · `python days/01-nine-elevenths/day01.py`
 
-The room behaved as if people thought about four steps down from 50. Going from 0 to 100 on one entry moves the target by only 0.13.
+Four steps down from 50 gives 22.41, close to the real average. That doesn’t show how anyone actually reasoned. Going from 0 to 100 on one entry moves the target by only 0.13.
 
 ## Evidence
 

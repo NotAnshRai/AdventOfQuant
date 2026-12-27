@@ -34,7 +34,7 @@ Those three forts were worth only 24 of 55 points. Small wins elsewhere still ma
 
 [day14.py](day14.py) · `python days/14-snow-fort-siege/day14.py`
 
-The full field was never published, so this uses four kinds of simulated room. In all of them the last 11 soldiers win back less than their 2.75 fee. The real winner hired three.
+The full field was never published, so this uses four kinds of simulated room, with army sizes drawn from the published hiring bands. In all of them the last 11 soldiers win back less than their 2.75 fee. The real winner hired three.
 
 ## Evidence
 

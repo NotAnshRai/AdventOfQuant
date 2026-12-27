@@ -34,6 +34,8 @@ I’d run the same policy with the preview switched off to isolate its value. Ma
 
 The archived fifth version opens at 44. It keeps separate rival bid histories for different information states, adjusts bids for the remaining budget and prices a chance of seeing the next box. It matches the recorded checks. This is a candidate copy, not a server export.
 
+The file expects the host to supply Python’s math module. It can also ask for more coins than it has left on the last box, so anything else that runs it should cap each bid at the remaining budget. I left the original unchanged.
+
 ## Evidence
 
 [Field summary](field.json) · [Result ledger](../../data/rounds.csv) · [Source notes](../../data/README.md#season-files)

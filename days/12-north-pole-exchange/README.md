@@ -28,7 +28,7 @@ My routes returned 101.891 Candy. The shorter loop attracted 35.3% of the field�
 
 At frozen rates, committing all 100 to CTBC would yield 102.02, only 0.129 more. Changing the allocation can itself change rates. That small gap is why I’d recompute congestion before claiming the simpler route would have beaten mine.
 
-![Gross return per 100 Candy · my routes in orange](comparison.png)
+![Net gain per 100 Candy at the final rates, with my 70 / 30 split in orange](comparison.png)
 
 ## Code
 

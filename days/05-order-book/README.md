@@ -32,7 +32,7 @@ I kept size at ten even when I knew least. To tell whether the wider quote prote
 
 [day05.py](day05.py) · `python days/05-order-book/day05.py`
 
-This answers the question above, in a small simulated market. Crates I trade are worth about 2 less than my estimate with two dice seen and about 1.2 less with three. My 17.5 quote with one die almost never trades. Quoting 4 away instead loses a little on every unit.
+This answers the question above, in a small simulated market. On the crates I actually trade, the value moves against my side by about 2.1 a unit with two dice seen and 1.2 with three. My 17.5 quote with one die almost never trades. Quoting 4 away instead loses a little on every unit.
 
 ## Evidence
 

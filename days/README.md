@@ -36,4 +36,4 @@ python days/18-christmas-market/day18.py
 | 24 | [Gift Wall](24-gift-wall/README.md) | [day24.py](24-gift-wall/day24.py) | What is the best set of bids? |
 | 25 | [Present Raid](25-present-raid/README.md) | [day25.py](25-present-raid/day25.py) | Where do the routes collide? |
 
-Days 2, 5 and 14 use simulated rivals, and Day 17 guesses how rivals flew the second time, because the full fields were never published. Each script says so at the top. [test_days.py](../tests/test_days.py) checks the others against the result pages.
+Days 2, 5 and 14 use simulated rivals, and Day 17 guesses how rivals flew the second time, because the full fields were never published. Each script says so at the top. [test_days.py](../tests/test_days.py) checks selected calculations for all 25. [charts.py](charts.py) redraws the Day 12, 15 and 16 charts.

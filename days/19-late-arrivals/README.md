@@ -34,7 +34,7 @@ A gap of 0.6 percentage points in win rate still left 21 entrants ahead. I’d k
 
 [day19.py](day19.py) · `python days/19-late-arrivals/day19.py`
 
-This simulates every arrival time against the real room and finds the same order, 19 then 18 then 17 then 20. If a quarter of the earliest crowd had come ten later, 20 would have been level with the best.
+This simulates every arrival time against the real room and puts 17, 18 and 19 within 0.2 points of each other, all ahead of 20. Over ten runs 19 led seven times and 18 three, so I wouldn’t pick between them. In a version where a quarter of the earliest crowd comes ten later, 20 has the highest estimated win rate.
 
 ## Evidence
 

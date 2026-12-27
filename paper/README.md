@@ -22,9 +22,9 @@ Suppose I have several plausible fields of opponents. For each one, I calculate 
 
 It tells me exactly what I expect to earn per match for any fixed choice. To see why, write the payoff against a rival as M(x, y), the share playing y in room r as qᵣ(y) and the weight of the room as wᵣ. I can sum the payoffs first or average the shares first.
 
-$$
+```math
 \mathbb E[U_r(x)] = \sum_r w_r\sum_y M(x,y)q_r(y) = \sum_y M(x,y)\bar q(y).
-$$
+```
 
 Tournament points depend on how well the other players do against one another. In the archived auction simulation, **rearranging the same bids across rooms moved the value of my entry by 12 points**. I can show why that happens with just two opponents.
 
@@ -34,29 +34,32 @@ The higher bid receives 100. Equal bids split the prize. Both players pay their 
 
 For the replay I used the contest’s rank curve. I call the share of rivals ahead of me u, counting a tie on net as half. This reproduces the score on my result screen.
 
-$$
+```math
 P(u) = 30 + 70\frac{1-u}{1+2u} = -5 + \frac{105}{1+2u}.
-$$
+```
 
-The slow version of my scorer plays every pair, then removes my own score before counting who beat me. That last detail matters in a room of three. Here is the calculation for a bid of 40.
+The slow version of my scorer plays every pair, then removes my own score before counting who beat me. That last detail matters in a room of three. Here is the calculation for two bids, 21 and 46.
 
-| Rival bids | My net | Their nets | My points |
-|---|---:|---:|---:|
-| 30 and 30 | +60 | −5, −5 | 100 |
-| 100 and 100 | −40 | −25, −25 | 30 |
-| 30 and 100 | +10 | −30, 0 | 100 |
+| Rival bids | Net at 21 | Points at 21 | Net at 46 | Points at 46 |
+|---|---:|---:|---:|---:|
+| 20 and 45 | +29 | 47.5 | +54 | 100 |
+| 100 and 100 | −21 | 100 | −46 | 30 |
+| **First experiment, mean** | **+4** | **73.75** | **+4** | **65** |
+| 20 and 100 | +29 | 100 | +4 | 100 |
+| 45 and 100 | −21 | 30 | +4 | 100 |
+| **Second experiment, mean** | **+4** | **65** | **+4** | **100** |
 
-In the first experiment the two rivals always match. Half the time I face two 30s and half the time two 100s. In the second I always face one of each. A randomly chosen rival is equally likely to bid 30 or 100 in both experiments.
+Each experiment picks one of its two rooms with equal chance. In the first, the 20 and the 45 always meet. In the second they never do. A randomly chosen rival bids 20 a quarter of the time, 45 a quarter of the time and 100 half the time in both.
 
-**My expected net is 10 either way. My expected points go from 65 to 100.** I can check all 101 bids in this example. Bid 31 maximises expected net in both experiments. For points, the first favours 100 alone, while the second favours every integer from 31 through 49.
+**Bids 21 and 46 both expect a net of 4 either way. For points, the first experiment favours 21 and the second favours 46.** I checked all 101 bids. No bid has a higher expected net than 4 in either experiment. The best bids for points are 21 through 24 in the first and 46 through 49 in the second.
 
-![Equal expected net can lead to different tournament scores.](../figures/auction_pairs.png)
+![Equal expected net can lead to different best bids for points.](../figures/auction_pairs.png)
 
-_Equal expected net can lead to different tournament scores._
+_Equal expected net can lead to different best bids for points._
 
-The surprising bid is 100. Against two 30s it earns zero and still beats both players, who each net −5. Against two 100s everyone ties. Averaging 100 and 47.5 gives 73.75 points.
+Bid 21 loses 21 a match against two 100s and still takes first place, because each of them averages −25.
 
-One archived scorer gives 30 points for exactly zero net. That changes the first experiment. A second example in the [methods appendix](METHODS.md) gives different optimal bids under both scoring conventions. I use the rank curve alone in the main text.
+The [contest rules](https://advent.istc.co/rules) give a day score of exactly zero 30 points. The best bids in this example are the same with or without that rule. Elsewhere I use the rank curve alone. Applying the rule to the simulated rooms still leaves 82 in front.
 
 ## Why 82 edged out 4
 
@@ -71,9 +74,9 @@ Bid 4 had the best mean net and the lowest mean fraction ahead. Bid 82 had the b
 
 A one-place improvement is worth more near the top. The slope of the curve is nine times as steep at first place as at last. Its second derivative is positive across the entire range.
 
-$$
+```math
 P''(u)=\frac{840}{(1+2u)^3},\qquad J_b=\mathbb E[P(u_b)]-P(\mathbb E[u_b]).
-$$
+```
 
 The gap J measures the cost of evaluating the curve at the average placement. It is 5.411 points for 4 and 6.605 for 82. Bid 82 gives up 0.472 points on average placement, then gains 1.194 from the difference in J. **That leaves 0.722 points in its favour**, calculated before rounding. The two bids have different means, so comparing variances alone would miss part of the explanation.
 
@@ -104,9 +107,9 @@ I was weighing 72, 82 and 83. What tipped me towards 83 was seeing several AI mo
 
 The same move turned a loss against 83 into a tie. In either case my share of the prize rose by 50, but I paid the extra carrot against everyone. Let f(b) be the share of rivals bidding b.
 
-$$
+```math
 U(b+1)-U(b)=50\,[f(b)+f(b+1)]-1.
-$$
+```
 
 I needed at least six of my 294 rivals to bid 82 or 83 for the move to improve my average net. Two bid 82 and three bid 83. Going back to 82 would have recovered **only 0.22 tournament points**.
 
@@ -140,9 +143,9 @@ Another rule in the archive chose 5. Among bids within one expected point of the
 
 Each player chooses a step from 1 to 100 and gets one snowball. Throwing later improves accuracy. An earlier hit ends the duel. An earlier miss is silent, so the other player can still throw. With p = x/100 and q = y/100 the payoff is my probability of winning less my probability of losing.
 
-$$
-M(x,y)=\begin{cases}p-(1-p)q&x<y,\\0&x=y,\\(1-q)p-q&x>y.\end{cases}
-$$
+```math
+M(x,y)=\begin{cases}p-(1-p)q&x\lt y,\\0&x=y,\\(1-q)p-q&x\gt y.\end{cases}
+```
 
 In my notebook I compared two simple crowds. In A, everyone throws at 50. In B, half throw at 40 and half at 60. I used λ for the weight on B.
 
@@ -164,7 +167,7 @@ Searching all 100 steps gives **49 → 39 → 59**, with switches at 75/98 and 1
 
 _The full range and the interval where 39 leads. The dashed line is the best payoff across all 100 steps._
 
-If I protect my worst payoff I pick 39. If I minimise the most I could leave on the table I pick 49. My largest regret then falls from 0.150 to 0.110, but my guaranteed payoff falls from 0.085 to 0.039. I preferred 49 in that exercise. I would want to know how much that lost safety costs in tournament points before using the same rule in a contest.
+Among single steps, protecting my worst payoff gives 39. Minimising the most I could leave on the table gives 49. My largest regret then falls from 0.150 to 0.110, but my guaranteed payoff falls from 0.085 to 0.039. I preferred 49 in that exercise. I would want to know how much that lost safety costs in tournament points before using the same rule in a contest.
 
 ### A check against strategic play
 

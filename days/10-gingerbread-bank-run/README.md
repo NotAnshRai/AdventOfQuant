@@ -34,7 +34,7 @@ I protected the deposit but left three interest payments available in that field
 
 [day10.py](day10.py) · `python days/10-gingerbread-bank-run/day10.py`
 
-This averages over all 41 possible limits. Against the real room, day 8 pays most on average (225) with a risk of 120. Day 7 pays 220 in every case, so day 6 was one day too careful.
+This averages over all 41 possible limits. Against the real room, day 8 pays most on average (225) with a worst payout of 120. Day 7 pays 220 in every case, so day 6 was one day too careful.
 
 ## Evidence
 

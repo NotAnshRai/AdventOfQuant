@@ -36,7 +36,7 @@ Of 277 valid routes, 233 used all 32 steps. They averaged 57.63. The 35 using 28
 
 [day25.py](day25.py) · `python days/25-present-raid/day25.py`
 
-This races whole routes. The winning route starts at L2, in my corner. It takes L2 and K2 before I arrive and ties me at J2, which costs me 10 of my 84 presents. A rival one square ahead on my own route would leave me 5.
+This races whole routes, using the archived candidate path for mine. The winning route starts at L2, in my corner. It takes L2 and K2 before I arrive and ties me at J2, which costs me 10 of my 84 presents. A rival one square ahead on my own route would leave me 5.
 
 ## Evidence
 

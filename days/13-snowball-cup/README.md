@@ -34,7 +34,7 @@ A late switch moved three tickets from Cookie to Wrapping. Cookie earned three p
 
 [day13.py](day13.py) · `python days/13-snowball-cup/day13.py`
 
-This plays the cup 400,000 times with the final strengths. The late switch cost only about 0.5 points on average, so the six points were mostly the draw. Ten tickets on Titans had the best average of the options I tried, with much bigger swings.
+This plays the cup 400,000 times with the final strengths. The late switch cost about 0.5 points on average, far less than the six it cost in this bracket. Ten tickets on Titans had the best average of the options I tried, with much bigger swings.
 
 ## Evidence
 

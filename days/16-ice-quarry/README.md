@@ -36,7 +36,7 @@ The straightforward 10–19 set won according to the archive. My shortlist gave 
 
 [day16.py](day16.py) · `python days/16-ice-quarry/day16.py`
 
-This reprices any ten gems. Even with a perfect forecast my list was only slightly ahead of gems 10 to 19, and against the real room it was far behind. It was a small edge that depended completely on the forecast.
+This reprices any ten gems. If the forecast had been right, my list would have been worth 0.594 against 0.569 for gems 10 to 19. Against the real room it was 0.487 against 0.604. It was a small edge that depended completely on the forecast.
 
 ## Evidence
 

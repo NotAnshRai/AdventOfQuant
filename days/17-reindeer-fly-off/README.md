@@ -32,7 +32,7 @@ Finishing highest tells me about my rivals’ heights. It gives much less direct
 
 [day17.py](day17.py) · `python days/17-reindeer-fly-off/day17.py`
 
-This runs both plans under the same fog against the same rivals. Opening at 42 costs about 0.2 points on the first flight, before the second height matters. The rivals’ second heights are guesses, so only the first-flight gap is solid.
+This runs four plans, including mine and the winner’s, under the same fog against the same rivals. Opening at 42 costs about 0.2 points on the first flight, before the second height matters. The rivals’ second heights are guesses, so only the first-flight gap is solid.
 
 ## Evidence
 
