@@ -20,12 +20,7 @@ Ranking also involves the payoffs that rivals earn against each other. The two s
 Let $`x,y\in\{1,\ldots,100\}`$, $p=x/100$ and $q=y/100$. An earlier miss leaves the later shot live. Equal steps give equal win and loss probabilities. Hence the signed match value is
 
 ```math
-M(x,y)=
-\begin{cases}
-p-(1-p)q & x\lt y,\\
-0 & x=y,\\
-(1-q)p-q & x\gt y .
-\end{cases}
+M(x,y)=\begin{cases}p-(1-p)q&x\lt y,\\0&x=y,\\(1-q)p-q&x\gt y.\end{cases}
 ```
 
 For ranking, use the exact integer kernel $10^4M=100(x-y)+\mathrm{sign}(y-x)xy$. Every one of its 10,000 entries is checked against the direct calculation. For 521 rivals the original display is $50+50U$. At 63 this gives 51.71036. The later calendar credits 99.8. That is the share of rivals beaten with ties at half, 520 out of 521. Rank points from the auction's curve only apply from Day 13.
