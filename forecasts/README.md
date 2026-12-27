@@ -10,7 +10,7 @@ On ten nights I simulated the whole room before the round closed. Here I score t
 
 **My ranges were too narrow.** For each option I took the range that held 80% of my simulated rooms. The real share landed inside it 55 times out of 95, or 58%. If my rooms had been right I would expect about 81. I tested that by letting one of my own rooms stand in for the real one. In 20,000 tries, 55 or fewer never came up.
 
-**They still beat a blind guess.** On average 19.4% of the room sat in the wrong place. Spreading everyone evenly over the options gets 34.2% wrong. My forecast won in nine of the ten games. The exception is Gift Rush.
+**They still beat a blind guess.** Across ten games, my forecasts achieved 80.6% average distributional overlap with observed crowds, compared with 65.8% for a uniform baseline. Overlap is 100% minus the total variation distance, the share of the room that would have to move to turn one crowd into the other. The table lists that distance as players in the wrong place. My forecast won in nine of the ten games. The exception is Gift Rush.
 
 **I underrated the unlikely choices.** Of the 40 misses, 28 were options more popular than my range allowed. Options I gave less than a quarter of an even share got 1.5% of the room instead of 0.7%. My favourites got 22.1% instead of 27.2%.
 
@@ -45,7 +45,7 @@ The ranges caught more without getting wider on average. They grew on four night
 
 ## How sure am I?
 
-- **The grouping matters a little.** I group numbered choices in tens, or a similar split for the shorter games. With groups of 5, 20 or 25 my own ranges catch 49% to 67%, and the rule lifts the later games to between 71% and 82%. The range score improves with groups of 5 and 25 and is level with groups of 20.
+- **The grouping matters a little.** I group numbered choices in tens, or a similar split for the shorter games. With groups of 5, 20 or 25 my own ranges catch 49% to 67%, and the rule lifts the later games to between 71% and 82%. The range score improves with groups of 5 and 25 and is level with groups of 20. Overlap runs from 78.0% to 84.2%, against 65.1% to 69.5% for the baseline.
 - **Ten games is a small sample.** Options in the same game also move together, so 95 options are worth far fewer than 95 separate tests.
 - **I chose this test after the contest.** The rule never sees a later game, but I knew all the results when I wrote it.
 - **The save times are my own.** Each model was last saved before that night’s midnight close, and [models.csv](models.csv) lists when. A reader can’t check my file times. Next time I would commit the forecast before the close.

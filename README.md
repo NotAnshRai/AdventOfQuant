@@ -96,7 +96,7 @@ This project asks **when can I replace a whole field with an average opponent?**
 On ten nights I simulated the whole room before the round closed. I scored those forecasts against the real rooms.
 
 - **Too sure.** My 80% ranges caught the real share 55 times out of 95, or 58%.
-- **Better than guessing.** They placed 81% of the room correctly on average. An even spread manages 66%.
+- **Better than guessing.** Across ten games, my forecasts achieved 80.6% average distributional overlap with observed crowds, compared with 65.8% for a uniform baseline.
 - **Partly fixable.** A range learned only from earlier games lifts the last seven games from 61% to 73%, with the same average width.
 
 ![Real shares landed inside my ranges less often than they should have. A range learned from earlier games did better.](figures/forecast_scorecard.png)

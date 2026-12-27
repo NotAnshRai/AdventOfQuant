@@ -21,6 +21,8 @@ class ForecastTests(unittest.TestCase):
 
     def test_totals(self):
         self.assertEqual((sum(r["inside"] for r in self.rows), sum(r["options"] for r in self.rows)), (55, 95))
+        overlap = [100 - np.mean([r[k] for r in self.rows]) for k in ("wrong_place", "even_guess")]
+        np.testing.assert_allclose(overlap, [80.6, 65.8], atol=0.05)
         later = [r for r in self.rows if "k" in r]
         self.assertEqual([r["day"] for r in later], [10, 11, 12, 17, 19, 22, 25])
         self.assertEqual((sum(r["inside"] for r in later), sum(r["inside_fixed"] for r in later)), (43, 52))
