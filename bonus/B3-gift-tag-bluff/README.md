@@ -4,7 +4,7 @@
 
 17–19 December 2026 · Sequential bidding · **9 / 304    ·    94.7 pts**
 
-**B3 replaced Day 13   ·   35.3 → 94.7   (+59.4)**
+**B3 replaced Day 15   ·   35.4 → 94.7   (+59.3)**
 
 ## The game
 

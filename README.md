@@ -53,12 +53,12 @@ Days 1, 2, 21 and 22 use my account of the choice. Elsewhere I reconstruct how t
 | 10 | [Day 10 · Gingerbread Bank Run](days/10-gingerbread-bank-run/README.md) | Coordination | Withdraw on 6 | 169 / 420 | 59.1 |  | [py](days/10-gingerbread-bank-run/day10.py) |
 | 11 | [Day 11 · Cookie Jar](days/11-cookie-jar/README.md) | Shared prizes | 39 | 269 / 408 | 28.6 | [B1](bonus/B1-the-maximum-game/README.md) | [py](days/11-cookie-jar/day11.py) |
 | 12 | [Day 12 · North Pole Exchange](days/12-north-pole-exchange/README.md) | Exchange routes | 70 CTBC, 30 CTBSC | 44 / 389 | 88.1 |  | [py](days/12-north-pole-exchange/day12.py) |
-| 13 | [Day 13 · Snowball Cup](days/13-snowball-cup/README.md) | Knockout risk | +6 / +3 / +1, −10 Icicle | 310 / 389 | 35.3 | [B3](bonus/B3-gift-tag-bluff/README.md) | [py](days/13-snowball-cup/day13.py) |
+| 13 | [Day 13 · Snowball Cup](days/13-snowball-cup/README.md) | Knockout risk | +6 / +3 / +1, −10 Icicle | 310 / 389 | 35.3 | [B2](bonus/B2-snowball-truce/README.md) | [py](days/13-snowball-cup/day13.py) |
 | 14 | [Day 14 · Snow Fort Siege](days/14-snow-fort-siege/README.md) | Weighted allocation | 11 hires, focus 7–9 | 8 / 382 | 96.3 |  | [py](days/14-snow-fort-siege/day14.py) |
-| 15 | [Day 15 · Snowman Contest](days/15-snowman-contest/README.md) | Stopping rule | 17 | 298 / 376 | 35.4 | [B4](bonus/B4-lowest-unique-gift/README.md) | [py](days/15-snowman-contest/day15.py) |
-| 16 | [Day 16 · Ice Quarry](days/16-ice-quarry/README.md) | Resource sharing | 3–9 and 17–19 | 330 / 350 | 31.4 | [B2](bonus/B2-snowball-truce/README.md) | [py](days/16-ice-quarry/day16.py) |
+| 15 | [Day 15 · Snowman Contest](days/15-snowman-contest/README.md) | Stopping rule | 17 | 298 / 376 | 35.4 | [B3](bonus/B3-gift-tag-bluff/README.md) | [py](days/15-snowman-contest/day15.py) |
+| 16 | [Day 16 · Ice Quarry](days/16-ice-quarry/README.md) | Resource sharing | 3–9 and 17–19 | 330 / 350 | 31.4 | [B5](bonus/B5-wrapped-boxes/README.md) | [py](days/16-ice-quarry/day16.py) |
 | 17 | [Day 17 · Reindeer Fly-Off](days/17-reindeer-fly-off/README.md) | Conditional policy | 42 / 3 / 12 / 42 | 173 / 346 | 48.0 |  | [py](days/17-reindeer-fly-off/day17.py) |
-| 18 | [Day 18 · Christmas Market](days/18-christmas-market/README.md) | Spatial competition | Cookies at 94 | 236 / 317 | 37.0 | [B5](bonus/B5-wrapped-boxes/README.md) | [py](days/18-christmas-market/day18.py) |
+| 18 | [Day 18 · Christmas Market](days/18-christmas-market/README.md) | Spatial competition | Cookies at 94 | 236 / 317 | 37.0 | [B4](bonus/B4-lowest-unique-gift/README.md) | [py](days/18-christmas-market/day18.py) |
 | 19 | [Day 19 · Late Arrivals](days/19-late-arrivals/README.md) | Move order | 20 | 22 / 324 | 87.4 |  | [py](days/19-late-arrivals/day19.py) |
 | 20 | [Day 20 · Frozen Chessboard](days/20-frozen-chessboard/README.md) | Live congestion | G6, held | 1 / 328 | 100.0 |  | [py](days/20-frozen-chessboard/day20.py) |
 | 21 | [Day 21 · Twenty-One Pips](days/21-twenty-one-pips/README.md) | Nontransitive dice | 1 1 1 5 6 7 | 21 / 319 | 86.2 |  | [py](days/21-twenty-one-pips/day21.py) |
@@ -74,10 +74,10 @@ The B1, B3, B4 and B5 pages link to archived Python policies with version notes.
 | December | Round | Game | Entry or policy | Place / entries | Points | Replaced · gain |
 |---|---|---|---|---:|---:|---|
 | 13–14 | [Bonus 1 · The Maximum Game](bonus/B1-the-maximum-game/README.md) | Common value | Stepped, about 68–92 | 1 / 397 | 100.0 | Day 11 · +71.4 |
-| 15–16 | [Bonus 2 · Snowball Truce](bonus/B2-snowball-truce/README.md) | Repeated play | Second version | 7 / 330 | 96.3 | Day 16 · +64.9 |
-| 17–19 | [Bonus 3 · Gift Tag Bluff](bonus/B3-gift-tag-bluff/README.md) | Sequential bidding | Archived Bonus3.py | 9 / 304 | 94.7 | Day 13 · +59.4 |
-| 20–22 | [Bonus 4 · Lowest Unique Gift](bonus/B4-lowest-unique-gift/README.md) | Adaptive competition | Histogram policy trials | 176 / 263 | 40.0 | Day 15 · +4.6 |
-| 23–25 | [Bonus 5 · Wrapped Boxes](bonus/B5-wrapped-boxes/README.md) | Budget allocation | Preview policy, v5 likely | 1 / 245 | 100.0 | Day 18 · +63 |
+| 15–16 | [Bonus 2 · Snowball Truce](bonus/B2-snowball-truce/README.md) | Repeated play | Second version | 7 / 330 | 96.3 | Day 13 · +61 |
+| 17–19 | [Bonus 3 · Gift Tag Bluff](bonus/B3-gift-tag-bluff/README.md) | Sequential bidding | Archived Bonus3.py | 9 / 304 | 94.7 | Day 15 · +59.3 |
+| 20–22 | [Bonus 4 · Lowest Unique Gift](bonus/B4-lowest-unique-gift/README.md) | Adaptive competition | Histogram policy trials | 176 / 263 | 40.0 | Day 18 · +3 |
+| 23–25 | [Bonus 5 · Wrapped Boxes](bonus/B5-wrapped-boxes/README.md) | Budget allocation | Preview policy, v5 likely | 1 / 245 | 100.0 | Day 16 · +68.6 |
 
 The tables use original daily scores before replacements. The calendar credits Day 4 with 99.8 after the scoring update. Some early snapshots have different entry counts. The [ledger](data/rounds.csv) notes where two snapshots differ. The five bonuses added 263.3 to the rounded daily figures. These sum to 1,986.0 after replacements. The official leaderboard shows 1,986.3. Rounding may explain the difference.
 

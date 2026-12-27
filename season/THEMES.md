@@ -72,4 +72,4 @@ These are retrospective readings of my entries. The specific numbers come from r
 | Lowest Unique Gift | 40.0 | Shared last-round counts can lead several bots to target the same vacancy. My payoff was 0.0602. Multiple code variants survive, so I cannot assign this result to a particular bug or policy. |
 | Wrapped Boxes | 100 | A box also carried first sight of the next one. That information had to be valued against the coins left for later. I used a Claude-assisted policy. The winning version is consistent with recorded checks. |
 
-The [bonus ledger](../data/bonus_accounting.csv) shows the five replacements. Bonus 5 alone added 63 by replacing a 37. The displayed contributions add to 1,986.0. The final leaderboard reads 1,986.3. Rounding is a plausible explanation for the gap. I use the leaderboard value.
+The [bonus ledger](../data/bonus_accounting.csv) shows the five replacements. Bonus 5 alone added 68.6 by replacing a 31.4. The displayed contributions add to 1,986.0. The final leaderboard reads 1,986.3. Rounding is a plausible explanation for the gap. I use the leaderboard value.

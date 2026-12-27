@@ -359,7 +359,7 @@ At frozen rates, committing all 100 to CTBC would yield 102.02, only 0.129 more.
 
 ## [Day 13 · Snowball Cup](../days/13-snowball-cup/README.md)
 
-**310 / 389    ·    35.3 pts**  ·  B3 replaced Day 13   ·   35.3 → 94.7   (+59.4)
+**310 / 389    ·    35.3 pts**  ·  B2 replaced Day 13   ·   35.3 → 96.3   (+61)
 
 ### The game
 
@@ -415,7 +415,7 @@ Those three forts were worth only 24 of 55 points. Small wins elsewhere still ma
 
 ## [Day 15 · Snowman Contest](../days/15-snowman-contest/README.md)
 
-**298 / 376    ·    35.4 pts**  ·  B4 replaced Day 15   ·   35.4 → 40   (+4.6)
+**298 / 376    ·    35.4 pts**  ·  B3 replaced Day 15   ·   35.4 → 94.7   (+59.3)
 
 ### The game
 
@@ -443,7 +443,7 @@ The sweep puts 46 just above 29, while one summary calls 29 best. They differ by
 
 ## [Day 16 · Ice Quarry](../days/16-ice-quarry/README.md)
 
-**330 / 350    ·    31.4 pts**  ·  B2 replaced Day 16   ·   31.4 → 96.3   (+64.9)
+**330 / 350    ·    31.4 pts**  ·  B5 replaced Day 16   ·   31.4 → 100   (+68.6)
 
 ### The game
 
@@ -499,7 +499,7 @@ Finishing highest tells me about my rivals’ heights. It gives much less direct
 
 ## [Day 18 · Christmas Market](../days/18-christmas-market/README.md)
 
-**236 / 317    ·    37.0 pts**  ·  B5 replaced Day 18   ·   37 → 100   (+63)
+**236 / 317    ·    37.0 pts**  ·  B4 replaced Day 18   ·   37 → 40   (+3)
 
 ### The game
 
@@ -751,7 +751,7 @@ Winning also changes what I should believe about the other nine signals. The arc
 
 ## [Bonus 2 · Snowball Truce](../bonus/B2-snowball-truce/README.md)
 
-**7 / 330    ·    96.3 pts**  ·  B2 replaced Day 16   ·   31.4 → 96.3   (+64.9)
+**7 / 330    ·    96.3 pts**  ·  B2 replaced Day 13   ·   35.3 → 96.3   (+61)
 
 ### The game
 
@@ -779,7 +779,7 @@ Over 50 rounds, a rival trying to cooperate throughout was likely to slip at lea
 
 ## [Bonus 3 · Gift Tag Bluff](../bonus/B3-gift-tag-bluff/README.md)
 
-**9 / 304    ·    94.7 pts**  ·  B3 replaced Day 13   ·   35.3 → 94.7   (+59.4)
+**9 / 304    ·    94.7 pts**  ·  B3 replaced Day 15   ·   35.4 → 94.7   (+59.3)
 
 ### The game
 
@@ -807,7 +807,7 @@ I’d measure the payoff of the final raise by my tag and the current price. An 
 
 ## [Bonus 4 · Lowest Unique Gift](../bonus/B4-lowest-unique-gift/README.md)
 
-**176 / 263    ·    40.0 pts**  ·  B4 replaced Day 15   ·   35.4 → 40   (+4.6)
+**176 / 263    ·    40.0 pts**  ·  B4 replaced Day 18   ·   37 → 40   (+3)
 
 ### The game
 
@@ -835,7 +835,7 @@ A fixed policy matched the best payoff of 0.0852. I’d test constant picks befo
 
 ## [Bonus 5 · Wrapped Boxes](../bonus/B5-wrapped-boxes/README.md)
 
-**1 / 245    ·    100.0 pts**  ·  B5 replaced Day 18   ·   37 → 100   (+63)
+**1 / 245    ·    100.0 pts**  ·  B5 replaced Day 16   ·   31.4 → 100   (+68.6)
 
 ### The game
 
@@ -859,4 +859,4 @@ I placed first. The archived payoff was 3,121.38, ahead of 3,112.23 by 9.15. A w
 
 ### Looking back
 
-I’d run the same policy with the preview switched off to isolate its value. Matching the diagnostic answers does not prove every line of the submitted code. The 100 points here replaced Day 18’s 37 and added 63 to my total.
+I’d run the same policy with the preview switched off to isolate its value. Matching the diagnostic answers does not prove every line of the submitted code. The 100 points here replaced Day 16’s 31.4 and added 68.6 to my total.

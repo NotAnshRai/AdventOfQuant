@@ -4,7 +4,7 @@
 
 23–25 December 2026 · Budget allocation · **1 / 245    ·    100.0 pts**
 
-**B5 replaced Day 18   ·   37 → 100   (+63)**
+**B5 replaced Day 16   ·   31.4 → 100   (+68.6)**
 
 ## The game
 
@@ -28,7 +28,7 @@ I placed first. The archived payoff was 3,121.38, ahead of 3,112.23 by 9.15. A w
 
 ## Looking back
 
-I’d run the same policy with the preview switched off to isolate its value. Matching the diagnostic answers does not prove every line of the submitted code. The 100 points here replaced Day 18’s 37 and added 63 to my total.
+I’d run the same policy with the preview switched off to isolate its value. Matching the diagnostic answers does not prove every line of the submitted code. The 100 points here replaced Day 16’s 31.4 and added 68.6 to my total.
 
 ## [Archived policy](archived_policy.py)
 

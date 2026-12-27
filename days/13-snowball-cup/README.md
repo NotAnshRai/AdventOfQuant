@@ -4,7 +4,7 @@
 
 13 December 2026 · Knockout risk · **310 / 389    ·    35.3 pts**
 
-**B3 replaced Day 13   ·   35.3 → 94.7   (+59.4)**
+**B2 replaced Day 13   ·   35.3 → 96.3   (+61)**
 
 ## The game
 

@@ -4,7 +4,7 @@
 
 15 December 2026 · Stopping rule · **298 / 376    ·    35.4 pts**
 
-**B4 replaced Day 15   ·   35.4 → 40   (+4.6)**
+**B3 replaced Day 15   ·   35.4 → 94.7   (+59.3)**
 
 ## The game
 

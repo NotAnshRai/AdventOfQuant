@@ -4,7 +4,7 @@
 
 16 December 2026 · Resource sharing · **330 / 350    ·    31.4 pts**
 
-**B2 replaced Day 16   ·   31.4 → 96.3   (+64.9)**
+**B5 replaced Day 16   ·   31.4 → 100   (+68.6)**
 
 ## The game
 

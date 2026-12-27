@@ -4,7 +4,7 @@
 
 18 December 2026 · Spatial competition · **236 / 317    ·    37.0 pts**
 
-**B5 replaced Day 18   ·   37 → 100   (+63)**
+**B4 replaced Day 18   ·   37 → 40   (+3)**
 
 ## The game
 

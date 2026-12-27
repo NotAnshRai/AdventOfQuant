@@ -4,7 +4,7 @@
 
 15–16 December 2026 · Repeated play · **7 / 330    ·    96.3 pts**
 
-**B2 replaced Day 16   ·   31.4 → 96.3   (+64.9)**
+**B2 replaced Day 13   ·   35.3 → 96.3   (+61)**
 
 ## The game
 

@@ -4,7 +4,7 @@
 
 20–22 December 2026 · Adaptive competition · **176 / 263    ·    40.0 pts**
 
-**B4 replaced Day 15   ·   35.4 → 40   (+4.6)**
+**B4 replaced Day 18   ·   37 → 40   (+3)**
 
 ## The game
 
