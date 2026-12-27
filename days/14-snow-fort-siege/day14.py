@@ -1,8 +1,8 @@
 """Day 14, Snow Fort Siege. Did the last 11 soldiers pay for themselves?
 
 The full field was never published, only averages per fort. The rivals here are
-random splits built around those averages. I run four kinds of room and only trust
-a conclusion that holds in all of them.
+random splits built around those averages, with army sizes from the published hiring
+bands. I run four kinds of room and only trust a conclusion that holds in all of them.
 """
 import csv
 from pathlib import Path
@@ -13,9 +13,13 @@ VALUE = np.arange(1, 11)
 MINE = np.array([2, 4, 4, 4, 3, 3, 26, 30, 33, 2])
 
 
+def read(name):
+    with open(Path(__file__).parent / name) as f:
+        return list(csv.DictReader(f))
+
+
 def load():
-    with open(Path(__file__).parent / "Day_14_forts.csv") as f:
-        rows = list(csv.DictReader(f))
+    rows = read("Day_14_forts.csv")
     return np.array([float(r["mean"]) for r in rows]), np.array([int(r["winner"]) for r in rows])
 
 
@@ -27,9 +31,15 @@ def net(a, field):
 
 def make_field(mean, spread, n, rng):
     """low spread = most rivals go all in on a few forts, high spread = everyone near the average"""
-    w = rng.dirichlet(spread * mean / mean.sum() * 10, n)
-    size = 100 + np.where(rng.random(n) < 0.17, 0, rng.exponential(35, n))
-    return np.rint(w * size[:, None]).astype(int)
+    low, high, count = np.array([[int(r[k]) for k in ("minimum", "maximum", "entries")]
+                                 for r in read("Day_14_soldiers_hired.csv")]).T
+    band = rng.choice(len(count), n, p=count / count.sum())
+    size = 100 + rng.integers(low[band], high[band] + 1)
+    want = rng.dirichlet(spread * mean / mean.sum() * 10, n) * size[:, None]
+    army = np.floor(want).astype(int)
+    # whole soldiers only: the largest fractions get the ones left over, so every army adds up
+    order = np.argsort(np.argsort(army - want, axis=1), axis=1)
+    return army + (order < (size - army.sum(1))[:, None])
 
 
 def trim(a, k):

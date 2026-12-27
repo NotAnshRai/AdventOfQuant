@@ -1,4 +1,8 @@
-"""Slow pairwise check from my original day22.py, with the example output moved to tests."""
+"""Slow pairwise check from my original day22.py, with the example output moved to tests.
+
+Points use the rank curve alone. The contest also gives a day score of exactly zero 30 points.
+The example below never has me on zero, so both rules agree on it.
+"""
 
 
 def net_payoff(bid, opponent_bid):
@@ -41,9 +45,9 @@ def advent_points(bids, player_index):
 
 def compare_pairings(bid):
     """Interactive check added for the report. The scoring functions above are unchanged."""
-    both = [(30, 30), (100, 100)]
-    split = [(30, 100), (100, 30)]
-    for label, rooms in [('Matching rivals', both), ('Different rivals', split)]:
+    first = [(20, 45), (100, 100)]
+    second = [(20, 100), (45, 100)]
+    for label, rooms in [('Low bids together', first), ('Low bids apart', second)]:
         net = sum(average_payoff(bid, room) for room in rooms) / 2
         pts = sum(advent_points([bid, *room], 0) for room in rooms) / 2
         print(f"{label:<18} mean net {net:7.2f}     mean points {pts:6.2f}")
@@ -52,7 +56,7 @@ def compare_pairings(bid):
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Change my bid in the two-room experiment.")
-    parser.add_argument("bid", nargs="?", type=int, default=40)
+    parser.add_argument("bid", nargs="?", type=int, default=21)
     args = parser.parse_args()
     if not 0 <= args.bid <= 100:
         parser.error("Use an integer from 0 to 100")

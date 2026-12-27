@@ -1,7 +1,7 @@
 """Day 6, Commodity Exchange. How sure did I need to be about Toy?"""
 from math import erf, sqrt
 
-NAMES = ["Candy", "Reindeer", "Toy", "Snow", "Insurance"]
+NAMES = ["Candy", "Reindeer", "Toy", "Snow", "Insurance"]      # Candy Bonds is "Bonds" in the data file
 ROOM = [21.4, 6.1, 25.9, 20.6, 25.9]        # published share of all coins, percent
 MINE = [53, 0, 42, 0, 5]
 
@@ -41,4 +41,4 @@ if __name__ == "__main__":
     for sd in (1, 2, 3, 5, 8):
         q = chance_below(25, 22.5, sd)
         ev = 53 * 1.5 + 42 * (3 * q + 0.5 * (1 - q))
-        print(f"  error of {sd} points: p = {q:.2f}, Candy + Toy part worth {ev:6.1f}")
+        print(f"  forecast error {sd} pp: p = {q:.2f}, Candy + Toy part worth {ev:6.1f}")

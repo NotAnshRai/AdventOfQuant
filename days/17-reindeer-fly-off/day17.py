@@ -1,4 +1,4 @@
-"""Day 17, Reindeer Fly-Off. Both plans under the same fog against the same rivals.
+"""Day 17, Reindeer Fly-Off. Four plans under the same fog against the same rivals.
 
 First heights are the published ones. Second heights were never published, only their
 medians (33, 35, 38), so I try three different guesses for how rivals fly second.
@@ -19,6 +19,7 @@ PLANS = {
 def first_heights():
     with open(Path(__file__).parent / "Day_17_first_heights.csv") as f:
         n = np.array([int(r["players"]) for r in csv.DictReader(f)], float)
+    n[42 - 1] -= 1                  # take my own flight out
     return n / n.sum()
 
 

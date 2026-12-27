@@ -49,15 +49,14 @@ def auction_plots():
     r=data('auction_pairs')
     fig,ax=plt.subplots(figsize=(9.4,2.65))
     style(ax)
-    ax.step(b,r['matched_points'],where='mid',color=rust,lw=2,label='Rivals match')
-    ax.step(b,r['split_points'],where='mid',color=teal,lw=2,label='Rivals differ')
-    ax.axvline(40,color=grey,ls=':',lw=1.25)
-    for key,col in [('split_points',teal),('matched_points',rust)]:
-        y=r[key][40]
-        ax.scatter([40],[y],s=37,color=col,zorder=3)
-        ax.annotate(str(int(y)),(40,y),xytext=(5,-4 if y>85 else 6),textcoords='offset points',va='top' if y>85 else 'bottom',color=col,weight='bold')
-    ax.set(xlabel='Trial bid',ylabel='Mean points',xlim=(-1,101),ylim=(24,106),xticks=range(0,101,10),yticks=(30,50,70,90))
-    ax.legend(loc='upper left',ncol=1,frameon=False)
+    ax.step(b,r['matched_b_points'],where='mid',color=rust,lw=2,label='20 meets 45')
+    ax.step(b,r['split_b_points'],where='mid',color=teal,lw=2,label='20 and 45 apart')
+    for key,col,bid,x in [('matched_b_points',rust,21,18),('split_b_points',teal,46,51)]:
+        y=r[key][bid]
+        ax.scatter([bid],[y],s=37,color=col,zorder=3)
+        ax.annotate(f'{bid}   /   {y:g}',(x,y),va='center',ha='right' if x<bid else 'left',color=col,weight='bold')
+    ax.set(xlabel='Trial bid',ylabel='Mean points',xlim=(-1,101),ylim=(24,107),xticks=range(0,101,10),yticks=(30,50,70,90))
+    ax.legend(loc='lower right',bbox_to_anchor=(1,.97),ncol=2,frameon=False)
     finish(fig,'auction_pairs')
     fig,ax=plt.subplots(figsize=(9.4,2.65))
     style(ax)

@@ -52,6 +52,12 @@ def one_round(plans, rng):
     return value, my_k, my_base, trades
 
 
+def my_side(side, value, base, price):
+    """how far the value beat my estimate, and my profit, both from my side of the trade"""
+    s = 1 if side == "buy" else -1
+    return s * (value - base), s * (value - price)
+
+
 def run(mine, rounds=2000, seed=5):
     rng = np.random.default_rng(seed)
     plans = [mine] + make_rivals(rng)
@@ -61,8 +67,7 @@ def run(mine, rounds=2000, seed=5):
         value, k, base, trades = one_round(plans, rng)
         seen[k] += 1
         for side, price in trades:
-            s = 1 if side == "buy" else -1
-            fills[k].append((s * (value - base), s * (value - price)))
+            fills[k].append(my_side(side, value, base, price))
     return seen, fills
 
 
@@ -71,9 +76,13 @@ if __name__ == "__main__":
     tight = {1: (4.0, 10), 2: (2.0, 10), 3: (1.5, 10)}
     for name, mine in [("what I entered", MINE), ("4 away with one die", tight)]:
         seen, fills = run(mine)
+        # value vs my side: a cheap crate hurts when I bought, an expensive one when I sold
         print(f"\n{name}")
-        print("dice  units a round  crate vs my estimate  profit a unit  profit a round")
+        print("dice  units a round  value vs my side  profit a unit  profit a round")
         for k in (1, 2, 3):
             f = np.array(fills[k]).reshape(-1, 2)
-            a, b = f.mean(0) if len(f) else (0, 0)
-            print(f"{k:4d}  {len(f) / seen[k]:13.2f}  {a:+20.2f}  {b:+13.2f}  {f[:, 1].sum() / seen[k]:+14.2f}")
+            if not len(f):
+                print(f"{k:4d}  {0:13.2f}  no trades")
+                continue
+            a, b = f.mean(0)
+            print(f"{k:4d}  {len(f) / seen[k]:13.2f}  {a:+16.2f}  {b:+13.2f}  {f[:, 1].sum() / seen[k]:+14.2f}")

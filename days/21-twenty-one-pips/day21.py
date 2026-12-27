@@ -35,6 +35,12 @@ def average(die, room):
     return sum(n * match(die, d) for d, n in room.items()) / sum(room.values())
 
 
+def rank(die, dice, room):
+    """1 plus the dice that do strictly better, so equal dice share a rank"""
+    mine = average(die, room)
+    return 1 + sum(average(d, room) > mine for d in dice)
+
+
 if __name__ == "__main__":
     dice = all_dice()
     print(len(dice), "different dice")
@@ -52,4 +58,4 @@ if __name__ == "__main__":
     ranked = sorted(dice, key=lambda d: -average(d, known))
     for d in ranked[:5]:
         print("  ", *d, f"{average(d, known):.1%}")
-    print("   mine:", f"{average(MINE, known):.1%}, number {ranked.index(MINE) + 1} of {len(dice)}")
+    print("   mine:", f"{average(MINE, known):.1%}, rank {rank(MINE, dice, known)} of {len(dice)}")

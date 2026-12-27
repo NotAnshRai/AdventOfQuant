@@ -1,7 +1,7 @@
 """How good were my crowd forecasts?
 
-On ten nights I simulated the whole room before the round closed. This puts each
-night's 500 simulated rooms next to the real room and asks two things.
+I saved each crowd model before its round closed. On 27 December I drew 500 rooms from
+every saved model. This puts them next to the real room and asks two things.
 1. Did the real share of each option land inside the range that held 80% of my rooms?
 2. Could I have fixed the ranges at the time, using only the games already played?
 
@@ -13,6 +13,7 @@ import csv
 import gzip
 import json
 import sys
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
@@ -99,7 +100,8 @@ def miss(forecast, real):
 def learn(past):
     """smallest miss size that would have covered 80% of options in earlier games, each game equal"""
     for k in np.sort(np.concatenate(past)):
-        if np.mean([np.mean(m <= k) for m in past]) >= 0.8:
+        # exact fractions: as floats, 4/5 can come out as 0.7999999 and skip the right k
+        if sum(Fraction(int((m <= k).sum()), len(m)) for m in past) >= len(past) * Fraction(4, 5):
             return k
 
 
@@ -155,13 +157,13 @@ def plot(games, rows):
     a.annotate("if my ranges were right", (76, 84), ha="right", color=grey, fontsize=9)
     a.plot(levels, hit, color=rust, lw=2, marker="o", ms=6)
     a.annotate(f"{hit[3]:.0f}%", (80, hit[3]), xytext=(4, -14), textcoords="offset points", color=rust, weight="bold")
-    a.set(xlim=(45, 100), ylim=(25, 100), xticks=levels[:-1], xlabel="Range I gave (%)")
+    a.set(xlim=(45, 100), ylim=(25, 100), xticks=levels[:-1], xlabel="Nominal coverage (%)")
     a.set_title("Real shares inside my range (%)", loc="left", fontsize=10, color=ink)
     x = np.arange(len(rows))
     before = np.array([100 * r["inside"] / r["options"] for r in rows])
     after = np.array([100 * r["inside_fixed"] / r["options"] if "k" in r else np.nan for r in rows])
     b.axhline(80, color=grey, ls="--", lw=1.3)
-    b.bar(x - .2, before, .36, color=rust, label="My range that night")
+    b.bar(x - .2, before, .36, color=rust, label="Redrawn range")
     b.bar(x + .2, after, .36, color=teal, label="Range learned from earlier games")
     b.set(xticks=x, xticklabels=[r["day"] for r in rows], ylim=(0, 122), yticks=range(0, 101, 20), xlabel="Day")
     b.set_title("Options inside the 80% range, by game (%)", loc="left", fontsize=10, color=ink)
@@ -183,11 +185,11 @@ if __name__ == "__main__":
     for r in rows:
         print(f"{r['day']:3d}  {r['game']:18s} {r['inside']:4d} of {r['options']:2d} {r['inside'] / r['options']:6.0%}"
               f"{r['wrong_place']:13.1f}%{r['expected']:18.1f}%{r['even_guess']:13.1f}%")
-    print(f"\nall ten games: {hits} of {n} inside = {hits / n:.0%}. It should be at least 80%.")
+    print(f"\nall ten games: {hits} of {n} inside = {hits / n:.0%}. Right forecasts would give about 80%.")
     print(f"average crowd error {np.mean([r['wrong_place'] for r in rows]):.1f}%, my rooms expected {np.mean([r['expected'] for r in rows]):.1f}%")
 
     right = if_i_was_right(games)
-    print(f"if my rooms were right I would expect {right.mean():.0f} of {n}, and {hits} or fewer in {(right <= hits).sum()} of {len(right):,} tries")
+    print(f"if my rooms were right I would expect {right.mean():.1f} of {n}, and {hits} or fewer in {(right <= hits).sum()} of {len(right):,} tries")
 
     above = sum(int((y > my_range(s)[1]).sum()) for _, s, y in games.values())
     print(f"misses: {above} real shares above my range, {n - hits - above} below")

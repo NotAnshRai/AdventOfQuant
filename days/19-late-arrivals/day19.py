@@ -50,6 +50,11 @@ if __name__ == "__main__":
     print("best times:", ", ".join(f"{t} ({w[t]:.2%})" for t in ranked[:6]))
     print(f"mine: 20 ({w[20]:.2%}), number {ranked.index(20) + 1} of 100")
 
+    # the top is close, so repeat it with other random numbers before trusting the order
+    runs = [win_rates(field, (17, 18, 19, 20), seed=s) for s in range(1, 11)]
+    first = [max(r, key=r.get) for r in runs]
+    print("ten more runs:", ", ".join(f"{t} averages {np.mean([r[t] for r in runs]):.2%} and leads {first.count(t)}" for t in (17, 18, 19, 20)))
+
     print("\nif part of the early crowd (1 to 10) had come 10 later")
     for part in (0.25, 0.5, 1.0):
         moved = field.copy()

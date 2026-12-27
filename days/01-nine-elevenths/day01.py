@@ -1,5 +1,5 @@
 """Day 1, Nine Elevenths. How many steps down did the room actually think?"""
-ROOM_MEAN = 21.72       # published
+ROOM_MEAN = 21.715      # published, before rounding (data/season_totals.csv)
 PLAYERS = 634
 K = 9 / 11
 

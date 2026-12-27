@@ -39,6 +39,10 @@ class ForecastTests(unittest.TestCase):
         # one game, five misses: the fourth smallest covers 80%
         self.assertEqual(S["learn"]([np.array([5, 1, 4, 2, 3])]), 4)
 
+    def test_learn_at_exactly_80_percent(self):
+        # (2/5 + 1 + 1) / 3 is exactly 4/5, which floats can miss
+        self.assertEqual(S["learn"]([np.array([1, 1, 2, 2, 2]), np.ones(5), np.ones(5)]), 1)
+
     def test_a_right_forecast_would_pass(self):
         # one of my own rooms standing in for the real one should land inside about 80% of the time
         right = S["if_i_was_right"](self.games, tries=2000)

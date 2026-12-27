@@ -1,4 +1,7 @@
-"""Day 15, Snowman Contest. Exact win rate of every target against the real room."""
+"""Day 15, Snowman Contest. Win rate of every target.
+
+The heights are exact. The rivals are estimated, because targets were only published in bands.
+"""
 import csv
 from pathlib import Path
 
@@ -53,4 +56,4 @@ if __name__ == "__main__":
         print(f"{t:6d}  {up:14.1%}  {P[t][1:] @ np.arange(1, TOP) / up:14.1f}  {calc[t - 1]:7.2f}  {site[t - 1]:9.2f}")
     print(f"\n17 against 29: {site[28] - site[16]:.2f} points of win rate")
     flat = [t for t in range(1, 101) if site[t - 1] > site.max() - 0.25]
-    print(f"targets within 0.25 points of the best: {min(flat)} to {max(flat)}, {len(flat)} of them")
+    print(f"{len(flat)} targets between {min(flat)} and {max(flat)} are within 0.25 points of the best")

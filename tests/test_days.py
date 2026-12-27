@@ -18,7 +18,9 @@ def day(n):
 
 class MatchesTheSite(unittest.TestCase):
     def test_01_target(self):
-        self.assertAlmostEqual(day(1).target(21.72), 17.767, delta=0.01)
+        d = day(1)
+        self.assertAlmostEqual(d.target(d.ROOM_MEAN), 17.767, places=3)
+        self.assertAlmostEqual(d.error(19.815), 2.048, places=3)
 
     def test_02_example(self):
         d = day(2)
@@ -37,6 +39,12 @@ class MatchesTheSite(unittest.TestCase):
         field = d.load()
         self.assertEqual(d.replay(field, 63, 63)[:2], (1, 2))
         self.assertEqual(d.replay(field, 63, 67)[0], 333)
+
+    def test_05_sides(self):
+        # value 25 against an estimate of 27, traded at 26: bad if I bought, good if I sold
+        d = day(5)
+        self.assertEqual(d.my_side("buy", 25, 27, 26), (-2, -1))
+        self.assertEqual(d.my_side("sell", 25, 27, 26), (2, 1))
 
     def test_06_payout(self):
         d = day(6)
@@ -94,6 +102,12 @@ class MatchesTheSite(unittest.TestCase):
         rival = np.array([[5, 5, 5, 10, 10, 15, 10, 10, 10, 20]])
         self.assertAlmostEqual(d.net(me, rival), 29.5)
 
+    def test_14_armies_add_up(self):
+        d = day(14)
+        size = d.make_field(d.load()[0], 1.0, 5000, np.random.default_rng(1)).sum(1)
+        self.assertEqual((size.min(), size.max()), (100, 200))
+        self.assertAlmostEqual((size == 100).mean(), 62 / 373, delta=0.02)
+
     def test_15_curve(self):
         d = day(15)
         P = np.array([d.heights(t) if t else np.eye(1, d.TOP)[0] for t in range(201)])
@@ -107,6 +121,14 @@ class MatchesTheSite(unittest.TestCase):
         d = day(16)
         _, actual = d.load()
         self.assertAlmostEqual(sum(d.worth(g, actual) for g in d.MINE), 0.487, places=3)
+
+    def test_17_fog(self):
+        # fog at 50: 60 is lost, 42 beats 30. A tie goes to the higher tie break.
+        d = day(17)
+        h = np.array([[42, 60, 30], [60, 42, 30], [42, 42, 30], [42, 42, 30]])
+        tie = np.array([[0, 0, 0], [0, 0, 0], [.2, .1, 0], [.1, .2, 0]])
+        self.assertEqual(list(d.flight(h, np.full(4, 50), tie)), [2, 0, 2, 1])
+        self.assertAlmostEqual(d.score(d.PLANS["entered 42/3/12/42"], "anything")[0], 0.6317, delta=0.004)
 
     def test_18_market(self):
         d = day(18)
@@ -133,6 +155,17 @@ class MatchesTheSite(unittest.TestCase):
         d = day(21)
         self.assertEqual(len(d.all_dice()), 331)
         self.assertEqual([d.compare(d.MINE, f) for f in d.FAVOURITES], [(17, 16), (14, 13)])
+
+    def test_21_ties_share_a_rank(self):
+        d = day(21)
+        dice, room = d.all_dice(), {k: n for k, (n, _) in d.load().items()}
+        level = [x for x in dice if d.average(x, room) == d.average(d.MINE, room)]
+        self.assertEqual((d.average(d.MINE, room), len(level)), (115 / 128, 2))
+        self.assertEqual([d.rank(x, dice, room) for x in level], [7, 7])
+
+    def test_22_strictly_more_than_two_percent(self):
+        d = day(22)
+        self.assertEqual([d.needed(m) for m in (49, 50, 51, 294, 300)], [1, 2, 2, 6, 7])
 
     def test_22_replay(self):
         d = day(22)
